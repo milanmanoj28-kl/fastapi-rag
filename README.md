@@ -36,6 +36,14 @@ User → FastAPI → Chunking → Embeddings → ChromaDB → Retrieve → LLM �
 
 ## Option 1 — Run with Docker
 
+Install Docker
+
+Download and install Docker Desktop from google:
+
+* Verify installation from the terminsl/cmd:
+
+docker --version
+
 * Build the image:
 
 docker build -t rag-api .
@@ -105,3 +113,4 @@ The application is fully Dockerized and ready for deployment to:
 - Embedding-based Similarity
 - Backend API Design
 - Containerization with Docker
+
